@@ -1,0 +1,29 @@
+{
+  "name": "fundpilot",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Personal fund analysis MVP for CSV import, fund metrics, portfolio tracking, and risk tips.",
+  "scripts": {
+    "dev": "WATCHPACK_POLLING=true next dev --webpack --hostname 127.0.0.1",
+    "build": "next build",
+    "start": "next start --hostname 127.0.0.1",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "verify": "npm run lint && npm test && npm run build"
+  },
+  "dependencies": {
+    "next": "^16.2.6",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6",
+    "recharts": "^3.8.1"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "@types/react": "^19.2.15",
+    "@types/react-dom": "^19.2.3",
+    "eslint": "^9.39.4",
+    "eslint-config-next": "^16.2.6",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.7"
+  }
+}
